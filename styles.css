@@ -1,0 +1,58 @@
+/* Прості стилі для читабельності */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 24px;
+  background: #f5f7fb;
+  color: #222;
+}
+
+main {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px 24px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(10,10,10,0.06);
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cfd8e3;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.hint {
+  display: block;
+  margin-top: 4px;
+  color: #666;
+  font-size: 13px;
+}
+
+#errorList {
+  color: #b30000;
+  margin-bottom: 12px;
+}
+
+#errorList li {
+  margin-bottom: 6px;
+}
+
+#result {
+  margin-top: 12px;
+  font-weight: 600;
+}
